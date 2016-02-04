@@ -7,13 +7,15 @@ What we want: a comparative modeling server that runs RosettaCM
 1. Auto-updating frag picker (auto-updating NR database) 
 1. Auto build of Rosetta (release branch, runs units for RosettaCM, hybridze)
 
-## Example code
+## Examples and references
 
 1. [Example flask app](http://flask.pocoo.org/docs/0.10/quickstart/)
+1. [RaptorX](http://raptorx.uchicago.edu)
+1. [SWISS-MODEL](http://swissmodel.expasy.org)
 
 ## Vision
 
 Two options: 
 
 1. You will paste in a FASTA sequence, the server will make you a homology model 
-2. PDB w/ transition state and params g, the server will  
+2. You will enter a PDB and a Rosetta params file of a transition state inhibitor and the server will geo mine  
